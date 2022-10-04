@@ -1,4 +1,4 @@
-_An organization might reasonably start by building a master repository of API specs, but this will quickly run into limits that call for a database of API descriptions and metadata. But databases also have limitations: limited access controls, specialized calling conventions, and lack of high-level operations lead us to build an API for APIs, the Registry API._
+_An organization might reasonably start by building an organization-wide repository of API specs, but this will quickly run into limits that call for a database of API descriptions and metadata. But databases also have limitations: limited access controls, specialized calling conventions, and lack of high-level operations lead us to build an API for APIs, the Registry API._
 
 # Why not use a specs repo?
 
