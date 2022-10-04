@@ -4,6 +4,7 @@ Welcome to the registry wiki! This is home for documentation of new features, wo
 
 * [Analyzing APIs at Scale](/apigee/registry/wiki/analyzing-apis-at-scale): Why do we need an API registry?
 * [Analyzing APIs in Public API Collections](/apigee/registry/wiki/Analyzing-APIs-in-Public-API-Collections): Where can we find collections of API descriptions?
+* [Why did we make an API for registering APIs?](/apigee/registry/wiki/Why-did-we-make-an-API-for-registering-APIs%3F)
 
 # Project Organization
 
