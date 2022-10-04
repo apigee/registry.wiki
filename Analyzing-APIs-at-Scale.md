@@ -1,3 +1,5 @@
+_Why do we need an API registry?_
+
 # APIs are big
 
 APIs are big these days, and by all accounts they’re getting bigger.
