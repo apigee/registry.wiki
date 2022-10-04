@@ -35,12 +35,3 @@ With an API Registry, we have a structured way to look at APIs and answer questi
 * How are these APIs secured?
 * Are these API descriptions accurate?
 * Which of these APIs are duplicates or are solving the same problem?
-
-# Analyzing APIs in Public API Collections
-
-To explore some of the things that we can do with an API Registry, we look at two publicly-available collections:
-1. The [OpenAPI Directory](https://github.com/APIs-guru/openapi-directory), a large collection of OpenAPI descriptions of REST APIs curated by [apis.guru](https://apis.guru/). Here we look at patterns and properties of APIs across the industry.
-1. Google APIs for which we find descriptions in three places:
-    1. A subset of the [OpenAPI Directory](https://github.com/APIs-guru/openapi-directory)
-    1. [Google API Discovery Service](https://developers.google.com/discovery)
-    1. Protocol Buffer descriptions published in the [googleapis](https://github.com/googleapis/googleapis) repository on GitHub
