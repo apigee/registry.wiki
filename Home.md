@@ -8,3 +8,4 @@ Welcome to the registry wiki! This is home for documentation of new features, wo
 # Project Organization
 
 * [Project Repos](/apigee/registry/wiki/project-repos): The Registry project is organized across several open-source repositories.
+* [Project Protos](/apigee/registry/wiki/project-protos): The Registry API and applications use data structures and methods that are described with the Protocol Buffers language.
