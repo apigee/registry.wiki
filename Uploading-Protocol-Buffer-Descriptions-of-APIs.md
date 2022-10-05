@@ -7,12 +7,12 @@ The uploader makes these assumptions:
 - Each API spec is in a subdirectory of this top-level directory that is named with the corresponding API version. Version names begin with a lower-case `v` which is typically followed by a small integer. Optionally the words `alpha` or `beta` might appear between `v` and the integer. As an example, the first version of the Apigee Registry API is in `google/cloud/apigeeregistry/v1`.
 
 - Each API spec consists of protos and an additional YAML file that contains metadata in the [google.api.Service](https://github.com/googleapis/googleapis/blob/master/google/api/service.proto#L68) format, also known as “Service Configuration”. This includes the name of the API, which is not directly represented in the Protocol Buffer source files. The service configuration for the Apigee Registry API is in [apigeeregistry_v1.yaml](/googleapis/googleapis/blob/master/google/cloud/apigeeregistry/v1/apigeeregistry_v1.yaml) and begins as follows:
-```
-type: google.api.Service
-config_version: 3
-name: apigeeregistry.googleapis.com
-title: Apigee Registry API
-```
+    ```
+    type: google.api.Service
+    config_version: 3
+    name: apigeeregistry.googleapis.com
+    title: Apigee Registry API
+    ```
 
 - The `protoc` compiler can be used to compile the protos in the API directory from the common top-level directory and might import files from other directories under the common top-level.
 
