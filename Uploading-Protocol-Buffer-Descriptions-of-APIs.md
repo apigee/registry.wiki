@@ -2,7 +2,7 @@ The `registry` tool includes an uploader that imports Protocol Buffer API descri
 
 The uploader makes these assumptions:
 
-- All proto files are under a common top-level directory. In this case it’s the root of the https://github.com/googleapis/googleapis repo.
+- All proto files are under a common top-level directory. For Google APIs, this is the root of the https://github.com/googleapis/googleapis repo.
 
 - Each API spec is in a subdirectory of this top-level directory that is named with the corresponding API version. Version names begin with a lower-case `v` which is typically followed by a small integer. Optionally the words `alpha` or `beta` might appear between `v` and the integer. As an example, the description of the first version of the Apigee Registry API is in `google/cloud/apigeeregistry/v1`.
 
