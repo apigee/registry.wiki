@@ -4,9 +4,9 @@ The uploader makes these assumptions:
 
 - All proto files are under a common top-level directory. In this case it’s the root of the https://github.com/googleapis/googleapis repo.
 
-- Each API is in a subdirectory of this top-level directory that is named with the corresponding version of the API. These names begin with a lower-case `v` which is typically followed by a small integer. Optionally the words `alpha` or `beta` might appear between `v` and the integer. As an example, the first version of the Apigee Registry API is in `google/cloud/apigeeregistry/v1`.
+- Each API spec is in a subdirectory of this top-level directory that is named with the corresponding API version. Version names begin with a lower-case `v` which is typically followed by a small integer. Optionally the words `alpha` or `beta` might appear between `v` and the integer. As an example, the first version of the Apigee Registry API is in `google/cloud/apigeeregistry/v1`.
 
-- Each API is described by protos and an additional YAML file that contains metadata in the [google.api.Service](https://github.com/googleapis/googleapis/blob/master/google/api/service.proto#L68) format, also known as “Service Configuration”. This includes the name of the API, which is not directly represented in the Protocol Buffer source files. The service configuration for the Apigee Registry API is in [apigeeregistry_v1.yaml](/googleapis/googleapis/blob/master/google/cloud/apigeeregistry/v1/apigeeregistry_v1.yaml) and begins as follows:
+- Each API spec consists of protos and an additional YAML file that contains metadata in the [google.api.Service](https://github.com/googleapis/googleapis/blob/master/google/api/service.proto#L68) format, also known as “Service Configuration”. This includes the name of the API, which is not directly represented in the Protocol Buffer source files. The service configuration for the Apigee Registry API is in [apigeeregistry_v1.yaml](/googleapis/googleapis/blob/master/google/cloud/apigeeregistry/v1/apigeeregistry_v1.yaml) and begins as follows:
 ```
 type: google.api.Service
 config_version: 3
@@ -16,7 +16,7 @@ title: Apigee Registry API
 
 - The `protoc` compiler can be used to compile the protos in the API directory from the common top-level directory and might import files from other directories under the common top-level.
 
-For each API, the registry tool compiles the protos in the API directory, collects a list of dependencies from the compilation output (a FileDescriptorSet), and adds all of these files to a zip archive along with any YAML or JSON metadata files in the API directory. This zip archive is the API spec that is uploaded to the registry. It is “fully resolved” in that any client can download this zip archive, unpack it, and rerun protoc to compile the protos for use in any downstream tooling.
+For each API, the `registry` tool compiles the protos in the API directory, collects a list of dependencies from the compilation output (a FileDescriptorSet), and adds all of these files to a zip archive along with any YAML or JSON metadata files in the API directory. This zip archive is the API spec that is uploaded to the registry. It is “fully resolved” in that any client can download this zip archive, unpack it, and rerun protoc to compile the protos for use in any downstream tooling.
 
 The upload command is as follows:
 ```
@@ -30,4 +30,4 @@ registry upload bulk protos $DIRECTORY \
 	--project-id $PROJECT \
 	--base-uri https://github.com/googleapis/googleapis/blob/$COMMIT 
 ```
-With protos in the registry, we can run linters and other tools on API descriptions by reading the API specs from the registry, analyzing them, and putting the results back in the registry. This can be done concurrently and in a distributed way, since each API is described independently. 
+With these protos stored in the registry, we can run linters and other tools by reading API specs from the registry, analyzing them, and putting the results back in the registry. Since each API spec is independent and fully-resolved, these tools can run concurrently and in a distributed way. 
