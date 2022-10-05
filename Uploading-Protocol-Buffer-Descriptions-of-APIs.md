@@ -22,7 +22,7 @@ The upload command is as follows:
 ```
 registry upload bulk protos $DIRECTORY --project-id $PROJECTID
 ```
-Here `$DIRECTORY` is the top-level directory of proto files. With the optional `--base-uri` argument, we can specify the root of a path to be stored in each spec's `source_uri` field. Here we include the commit id from the cloned Git repository:
+Here `$DIRECTORY` is the top-level directory of proto files. This is a "bulk" uploader; it will upload every API spec that it finds meeting the above criteria. With the optional `--base-uri` argument, we can specify the root of a path to be stored in each spec's `source_uri` field. Here we include the commit id from the cloned Git repository:
 ```
 # Get the commit hash of the checked-out protos directory
 export COMMIT=`(cd $DIRECTORY; git rev-parse HEAD)`
