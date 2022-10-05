@@ -1,4 +1,4 @@
-The `registry` tool includes an opinionated uploader that loads Protocol Buffer API descriptions into the registry. It is designed to import APIs from [github.com/googleapis/googleapis](https://github.com/googleapis/googleapis) but will work with other APIs stored in a similar structure.
+The `registry` tool includes an uploader that loads Protocol Buffer API descriptions into the registry. It is designed to import APIs from [github.com/googleapis/googleapis](https://github.com/googleapis/googleapis) but will work with other APIs stored in a similar structure.
 
 The uploader makes these assumptions:
 
