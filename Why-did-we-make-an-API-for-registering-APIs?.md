@@ -6,7 +6,7 @@ Some organizations have started collecting API information in a master “specs�
 
 Another way to organize specs in repos is to have a separate git repository for each API. This requires a top-level directory of all of these spec repos - that’s either another repo or some kind of database, maybe a spreadsheet of links, and validation is still needed for all changes. (For example, specs should not be removed or changed for published versions of APIs).
 
-A second problem with specs repos is that they only provide very detailed views. People often require summaries and cross-sections. This calls for analytics and reports, and these need to be stored somewhere.
+Another problem with specs repos is that they only provide very detailed views. People often require summaries and cross-sections. This calls for analytics and reports, and these need to be stored somewhere.
 
 # Why not use a database?
 
