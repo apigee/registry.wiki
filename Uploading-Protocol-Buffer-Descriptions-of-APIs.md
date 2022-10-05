@@ -1,10 +1,10 @@
-The `registry` tool includes an uploader that loads Protocol Buffer API descriptions into the registry. It is designed to import APIs from [github.com/googleapis/googleapis](https://github.com/googleapis/googleapis) but will work with other APIs stored in a similar structure.
+The `registry` tool includes an uploader that imports Protocol Buffer API descriptions into the registry. It is designed to import API descriptions from [github.com/googleapis/googleapis](https://github.com/googleapis/googleapis) but will work with other API descriptions stored in a similar structure.
 
 The uploader makes these assumptions:
 
 - All proto files are under a common top-level directory. In this case it’s the root of the https://github.com/googleapis/googleapis repo.
 
-- Each API spec is in a subdirectory of this top-level directory that is named with the corresponding API version. Version names begin with a lower-case `v` which is typically followed by a small integer. Optionally the words `alpha` or `beta` might appear between `v` and the integer. As an example, the first version of the Apigee Registry API is in `google/cloud/apigeeregistry/v1`.
+- Each API spec is in a subdirectory of this top-level directory that is named with the corresponding API version. Version names begin with a lower-case `v` which is typically followed by a small integer. Optionally the words `alpha` or `beta` might appear between `v` and the integer. As an example, the description of the first version of the Apigee Registry API is in `google/cloud/apigeeregistry/v1`.
 
 - Each API spec consists of protos and an additional YAML file that contains metadata in the [google.api.Service](https://github.com/googleapis/googleapis/blob/master/google/api/service.proto#L68) format, also known as “Service Configuration”. This includes the name of the API, which is not directly represented in the Protocol Buffer source files. The service configuration for the Apigee Registry API is in [apigeeregistry_v1.yaml](/googleapis/googleapis/blob/master/google/cloud/apigeeregistry/v1/apigeeregistry_v1.yaml) and begins as follows:
     ```
@@ -14,9 +14,9 @@ The uploader makes these assumptions:
     title: Apigee Registry API
     ```
 
-- The `protoc` compiler can be used to compile the protos in the API directory from the common top-level directory and might import files from other directories under the common top-level.
+- The `protoc` compiler can be used to compile the protos in the API spec directory. It is invoked from the common top-level directory and might import files from other directories under that common top-level.
 
-For each API, the `registry` tool compiles the protos in the API directory, collects a list of dependencies from the compilation output (a FileDescriptorSet), and adds all of these files to a zip archive along with any YAML or JSON metadata files in the API directory. This zip archive is the API spec that is uploaded to the registry. It is “fully resolved” in that any client can download this zip archive, unpack it, and rerun protoc to compile the protos for use in any downstream tooling.
+For each API, the `registry` tool compiles the protos in the API spec directory, collects a list of dependencies from the compilation output (a FileDescriptorSet), and adds all of these files to a zip archive along with any YAML or JSON metadata files in the API spec directory. This zip archive is the API spec that is uploaded to the registry. It is “fully resolved” in that any client can download this zip archive, unpack it, and rerun protoc to compile the protos for use in any downstream tooling.
 
 The upload command is as follows:
 ```
