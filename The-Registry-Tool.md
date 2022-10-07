@@ -17,3 +17,5 @@ These "bulk-upload" API descriptions from three primary sources. For details of 
 - [Uploading OpenAPI Descriptions](/apigee/registry/wiki/Uploading-OpenAPI-Descriptions).
 - [Uploading Protocol Buffer Descriptions](/apigee/registry/wiki/Uploading-Protocol-Buffer-Descriptions).
 - [Uploading Google API Discovery Service Descriptions](https://github.com/apigee/registry/wiki/Uploading-Google-API-Discovery-Service-Descriptions).
+
+For more general usage, the `registry apply` command provides structured uploads in a style that should be familiar to `kubectl` users. For details, see [Uploading Information with `registry apply`](https://github.com/apigee/registry/wiki/Uploading-Information-with-registry-apply).
