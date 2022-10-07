@@ -7,6 +7,6 @@ The [OpenAPI Directory](https://github.com/APIs-guru/openapi-directory) is a lar
 # Google APIs
 
 We find descriptions of Google APIs in three places:
-1. Protocol Buffer descriptions published in the [googleapis](https://github.com/googleapis/googleapis) repository on GitHub. See [Uploading Protocol Buffer Descriptions](/apigee/registry/wiki/Uploading-Protocol-Buffer-Descriptions).
+1. Protocol Buffer descriptions in the [googleapis](https://github.com/googleapis/googleapis) repository. See [Uploading Protocol Buffer Descriptions](/apigee/registry/wiki/Uploading-Protocol-Buffer-Descriptions).
 1. The [Google API Discovery Service](https://developers.google.com/discovery). See [Uploading Google API Discovery Service Descriptions](https://github.com/apigee/registry/wiki/Uploading-Google-API-Discovery-Service-Descriptions).
 1. A subset of the [OpenAPI Directory](https://github.com/APIs-guru/openapi-directory/tree/main/APIs/googleapis.com). See [Uploading OpenAPI Descriptions](/apigee/registry/wiki/Uploading-OpenAPI-Descriptions).
