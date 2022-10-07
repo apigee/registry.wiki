@@ -24,4 +24,6 @@ AIPs allow teams to build lots of tools that “just work” across AIP-complian
 
 The Registry API closely follows the AIPs, allowing it to be implemented as a [Google Cloud API](https://cloud.google.com/apis).
 This also allows developers and users to take advantage of many Google API tools including the open source
-[api-linter](https://linter.aip.dev/) and code generators published at [github.com/googleapis](https://github.com/googleapis). 
+[api-linter](https://linter.aip.dev/) and code generators published at [github.com/googleapis](https://github.com/googleapis).
+
+For in-depth discussion of the design considerations behind the AIPs, see [API Design Patterns](https://www.manning.com/books/api-design-patterns) by J.J. Geewax.
