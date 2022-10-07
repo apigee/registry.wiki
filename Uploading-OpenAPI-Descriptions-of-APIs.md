@@ -22,7 +22,7 @@ Here `$DIRECTORY` is the top-level directory of API description files (typically
 ```
 # Get the commit hash of the checked-out specs directory
 export COMMIT=`(cd $DIRECTORY; git rev-parse HEAD)`
-registry upload bulk protos $DIRECTORY \
+registry upload bulk openapi $DIRECTORY \
 	--project-id $PROJECT \
 	--base-uri https://github.com/apis-guru/openapi-directory/blob/$COMMIT 
 ```
