@@ -13,7 +13,8 @@ The uploader makes these assumptions:
     name: apigeeregistry.googleapis.com
     title: Apigee Registry API
     ```
-
+  For the id of the API in the registry, the `.googleapis.com` suffix is removed.
+  
 - The `protoc` compiler can be used to compile the protos in the API spec directory. It is invoked from the common top-level directory and might import files from other directories under that common top-level.
 
 For each API, the `registry` tool compiles the protos in the API spec directory, collects a list of dependencies from the compilation output (a FileDescriptorSet), and adds all of these files to a zip archive along with any YAML or JSON metadata files in the API spec directory. This zip archive is the API spec that is uploaded to the registry. It is “fully resolved” in that any client can download this zip archive, unpack it, and rerun protoc to compile the protos for use in any downstream tooling.
