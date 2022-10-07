@@ -19,3 +19,5 @@ These "bulk-upload" API descriptions from three primary sources. For details of 
 - [Uploading Google API Discovery Service Descriptions](https://github.com/apigee/registry/wiki/Uploading-Google-API-Discovery-Service-Descriptions).
 
 For more general usage, the `registry apply` command provides structured uploads in a style that should be familiar to `kubectl` users. For details, see [Uploading Information with `registry apply`](https://github.com/apigee/registry/wiki/Uploading-Information-with-registry-apply).
+
+It is also possible to add information using direct calls to the methods of the Registry API. These can be made using subcommands of `registry rpc` as illustrated in [Uploading Information with the Registry API](https://github.com/apigee/registry/wiki/Uploading-Information-with-the-Registry-API).
