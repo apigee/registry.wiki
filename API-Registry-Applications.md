@@ -1,4 +1,4 @@
-_What can we do with our API registry?_
+_What can we do with an API registry?_
 
 Looking ahead, there are many things that we would like to automate using an API registry. Here are some examples:
 - Deploy services to Google Cloud Run (or other platforms) and store descriptions of these deployments in the registry.
