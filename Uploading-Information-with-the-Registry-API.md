@@ -1,6 +1,5 @@
 The Registry API includes low-level methods that can be used to directly add information to a registry.
-These are illustrated below with `registry rpc` subcommands that make direct calls to the
-methods of the [Registry Service](https://github.com/apigee/registry/blob/ef5b61a9c7b618c93557fb691930ee7bdd2da2e1/google/cloud/apigeeregistry/v1/registry_service.proto#L34).
+These are illustrated below with `registry rpc` subcommands that make direct calls to methods of the [Registry Service](https://github.com/apigee/registry/blob/ef5b61a9c7b618c93557fb691930ee7bdd2da2e1/google/cloud/apigeeregistry/v1/registry_service.proto#L34).
 
 ```
 registry rpc create-api \
