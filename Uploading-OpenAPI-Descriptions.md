@@ -6,11 +6,11 @@ The uploader makes these assumptions:
 
 - Each API spec is in a subdirectory of this top-level directory that is named with the corresponding API version. Version name styles vary widely, so for this we simply assume that the name of the lowest-level directory is the version name.
 
-- The version name is assumed to be the name of a version of an API. This is not necessarily true. According to the OpenAPI specification, version names in OpenAPI files describe the version of the document and not the API, but we find there is considerable confusion over this, and since this is a sample/experimental import, we make this assumption about the directory name. For the openapi-directory, these names match the `version` field in the OpenAPI documents, but this is not a requirement for our importer.
+- The version name is assumed to be the name of a version of an API. Due to a nuance of the OpenAPI Specification, this may not be true for these examples. In the OpenAPI Directory, version directory names are determined by the values in the version fields of the OpenAPI docuuments. But according to the OpenAPI Specification, version names in OpenAPI documents describe the version of the document and not the of API. We find there is considerable confusion over this, and since this is a sample/experimental import, we make the assumption that the directory name is the name of the API version. Note that the importer only considers the directory name and doesn't look at the value of the version field in the OpenAPI document.
 
-- OpenAPI specifications are in files named either `swagger.yaml` or `openapi.yaml`.
+- OpenAPI documents are in files named either `swagger.yaml` or `openapi.yaml`.
 
-- OpenAPI specifications are stored in a single file and are complete, i.e. "fully-resolved", with no references to external files.
+- OpenAPI documents are stored in a single file and are complete, i.e. "fully-resolved", with no references to external files.
 
 - The name of the API is derived from the remaining directories containing the API description, e.g. the Apigee Registry API is described in [googleapis.com/apigeeregistry/v1](https://github.com/APIs-guru/openapi-directory/tree/main/APIs/googleapis.com/apigeeregistry/v1) and the derived name of the API is `googleapis.com-apigeeregistry`.
 
