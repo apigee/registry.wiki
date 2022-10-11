@@ -5,7 +5,7 @@ _What types and relationships are represented in an API Registry?_
 All information in a registry is organized under a **project**, which in Google-hosted instances, corresponds to a Google Cloud project.
 To be consistent with other Google APIs, all resources under a project also have a specified location, which is currently limited to `global`.
 
-Resource names: `projects/{project}/locations/global`
+Resource names: `projects/{project}` (or `project/{project}/locations/global` as a resource parent)
 
 # APIs
 
