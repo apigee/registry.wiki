@@ -5,8 +5,9 @@ Welcome to the registry wiki! This is home for documentation of new features, wo
 * [Analyzing APIs at Scale](/apigee/registry/wiki/analyzing-apis-at-scale): Why do we need an API registry?
 * [Analyzing APIs in Public API Collections](/apigee/registry/wiki/Analyzing-APIs-in-Public-API-Collections): Where can we find collections of API descriptions?
 * [Why did we make an API for registering APIs?](/apigee/registry/wiki/Why-did-we-make-an-API-for-registering-APIs%3F)
-* [API Registry Applications](https://github.com/apigee/registry/wiki/API-Registry-Applications): What can we do with an API registry?
-* [Design Foundations of the Registry](https://github.com/apigee/registry/wiki/Design-Foundations-of-the-Registry): AIPs, Protocol Buffers, and gRPC
+* [API Registry Applications](/apigee/registry/wiki/API-Registry-Applications): What can we do with an API registry?
+* [Design Foundations of the Registry](/apigee/registry/wiki/Design-Foundations-of-the-Registry): AIPs, Protocol Buffers, and gRPC
+* [The Registry Schema](/apigee/registry/wiki/The-Registry-Schema): What types and relationships are represented in an API Registry?
 
 # Project Organization
 
