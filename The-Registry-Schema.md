@@ -2,36 +2,38 @@ _What types and relationships are represented in an API Registry?_
 
 # Projects
 
-Resource names: `projects/{project}/locations/global`
-
 All information in a registry is organized under a **project**, which in Google-hosted instances, corresponds to a Google Cloud project.
 To be consistent with other Google APIs, all resources under a project also have a specified location, which is currently limited to `global`.
 
-# APIs
+Resource names: `projects/{project}/locations/global`
 
-Resource names: `projects/{project}/locations/global/apis/{api}`
+# APIs
 
 **APIs** are top-level entries in the API catalog. APIs are high-level abstractions that correspond to a relationship between a producer and consumers to deliver a set of capabilities. Because these can be long-term relationships, APIs often have multiple versions in various lifecycle stages. 
 
-# API Versions
+Resource names: `projects/{project}/locations/global/apis/{api}`
 
-Resource names: `projects/{project}/locations/global/apis/{api}/versions/{version}`
+# API Versions
 
 A **version** represents a stable interface that an application developer would use to interact with an API. API versions are **abstract** (opposed to service implementations, aka deployments, which are **concrete**). Typically versions have names like ("v1", "v2") or ("1.0", "1.1"). Versions are especially of interest to API consumers, because consumers implement applications to use specific versions of APIs.
 
-# API Specs
+Resource names: `projects/{project}/locations/global/apis/{api}/versions/{version}`
 
-Resource names: `projects/{project}/locations/global/apis/{api}/versions/{version}/specs/{spec}`
+# API Specs
 
 A **spec** is a formal description of an API version. A spec may or may not be the primary API definition: some specs are used to implement APIs and others are representations of preexisting APIs. Both kinds of specs can be stored in the registry, meaning that some specs might be derived from others. Specs are stored with revisions, meaning that a history of changes is kept and is available for reference using spec revision IDs. Specs can be of any format. The format of an uploaded spec should be specified in the MIME type field of the spec resource. See [Media Types](https://apigee.github.io/registry/media_types.html) for recommended values.
 
-# API Deployments
+Resource names: `projects/{project}/locations/global/apis/{api}/versions/{version}/specs/{spec}`
 
-Resource names: `projects/{project}/locations/global/apis/{api}/deployments/{deployment}`
+# API Deployments
 
 A **deployment** represents a running instance of a service. Deployments are **concrete**. APIs can have multiple deployments that support different regions of availability, host different versions of the API, or provide different stability levels. Like specs, deployments are stored with revisions, allowing a history of changes to be tracked and referenced.
 
+Resource names: `projects/{project}/locations/global/apis/{api}/deployments/{deployment}`
+
 # Artifacts
+
+**Artifacts** allow registry clients to associate arbitrary information with resources in the registry, allowing flexibility and power to support complex applications. All other resources in the registry can have associated artifacts. This includes projects, APIs, versions, specs, and deployments. Artifacts are stored as blobs of data with associated MIME types stored in the artifact resources. See [Media Types](https://apigee.github.io/registry/media_types.html) for recommended values.
 
 Resource names:
 - `projects/{project}/locations/global/artifacts/{artifact}`
@@ -39,5 +41,3 @@ Resource names:
 - `projects/{project}/locations/global/apis/{api}/versions/{version}/artifacts/{artifact}`
 - `projects/{project}/locations/global/apis/{api}/versions/{version}/specs/{spec}/artifacts/{artifact}`
 - `projects/{project}/locations/global/apis/{api}/deployments/{deployment}/artifacts/{artifact}`
-
-**Artifacts** allow registry clients to associate arbitrary information with resources in the registry, allowing flexibility and power to support complex applications. All other resources in the registry can have associated artifacts. This includes projects, APIs, versions, specs, and deployments. Artifacts are stored as blobs of data with associated MIME types stored in the artifact resources. See [Media Types](https://apigee.github.io/registry/media_types.html) for recommended values.
