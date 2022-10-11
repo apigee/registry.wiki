@@ -9,7 +9,7 @@ Resource names: `projects/{project}` (or `project/{project}/locations/global` as
 
 # APIs
 
-**APIs** are top-level entries in the API catalog. APIs are high-level abstractions that correspond to a relationship between a producer and consumers to deliver a set of capabilities. Because these can be long-term relationships, APIs often have multiple versions in various lifecycle stages. 
+**APIs** are top-level entries in an API registry. APIs are high-level abstractions that correspond to a relationship between a producer and consumers to deliver a set of capabilities. Because these can be long-term relationships, APIs often have multiple versions in various lifecycle stages. 
 
 Resource names: `projects/{project}/locations/global/apis/{api}`
 
