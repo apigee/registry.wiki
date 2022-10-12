@@ -58,4 +58,4 @@ Conformance results are represented with ConformanceReport messages described in
 
 Conformance is summarized with scores that are computed based on the conformance reports. Score Definitions are stored at the top level of a project and are used by `registry compute score` to compute Score values associated with specs. Scores can be grouped together for display in ScoreCards that are computed automatically using ScoreCard Definitions.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6Vt9HW2A7n8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+For more discussion, watch [Incenting Better APIs with API Scoreboards - Shruti Parab, Google](https://www.youtube.com/watch?v=6Vt9HW2A7n8) from the 2022 API Specifications Conference.
