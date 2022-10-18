@@ -11,7 +11,7 @@ You can use the registry tool to create and manage the following :
 
 More detailed information on these is available in the [wiki](https://github.com/apigee/registry/wiki/The-Registry-Schema)
 
-## Pre-requisites:
+## Pre-requisites
 1. [Setup](https://cloud.google.com/apigee/docs/api-hub/get-started-api-hub) your API hub instance
 2. [gcloud CLI](https://cloud.google.com/sdk/docs/install) installed
 3. Download the registry tool from https://github.com/apigee/registry/releases for your operating system.
