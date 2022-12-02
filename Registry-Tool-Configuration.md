@@ -36,10 +36,12 @@ Notes:
 
 ### List configurations
 
+```
 $ registry config configurations list
 NAME       IS_ACTIVE  ADDRESS                               INSECURE
 hosted     false      apigeeregistry.googleapis.com:443     false
 local      true       localhost:8080                        true
+```
 
 ### Activate an existing configuration
 
@@ -108,10 +110,12 @@ Notes:
 
 ### List configurations
 
+```
 $ registry config configurations list
 NAME       IS_ACTIVE  ADDRESS                               INSECURE
 hosted     false      apigeeregistry.googleapis.com:443     false
 local      true       localhost:8080                        true
+```
 
 ### Activate an existing configuration
 
