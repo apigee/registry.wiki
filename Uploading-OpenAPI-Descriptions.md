@@ -16,13 +16,13 @@ The uploader makes these assumptions:
 
 The upload command is as follows:
 ```
-registry upload bulk openapi $DIRECTORY --project-id $PROJECTID
+registry upload openapi $DIRECTORY --project-id $PROJECTID
 ```
 Here `$DIRECTORY` is the top-level directory of API description files (typically `openapi-directory/APIs`). This is a "bulk" uploader; it will upload every API spec that it finds meeting the above criteria. With the optional `--base-uri` argument, we can specify the root of a path to be stored in each spec's `source_uri` field. Here we include the commit id from the cloned Git repository:
 ```
 # Get the commit hash of the checked-out specs directory
 export COMMIT=`(cd $DIRECTORY; git rev-parse HEAD)`
-registry upload bulk openapi $DIRECTORY \
+registry upload openapi $DIRECTORY \
 	--project-id $PROJECT \
 	--base-uri https://github.com/apis-guru/openapi-directory/blob/$COMMIT 
 ```
