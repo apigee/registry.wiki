@@ -4,11 +4,11 @@ The uploader makes these assumptions:
 
 - All API descriptions are stored remotely on the Google API Discovery service and can be listed with the [list operation](https://developers.google.com/discovery/v1/reference/apis/list) and can be fetched from the URL specified in the `discoveryRestUrl` field of each listing.
 
-- The API and version ids are derived from the `name` and `version` fields of the listing, possibly ["sanitized"](https://github.com/apigee/registry/blob/9bf1213bc7bf2ca5740bd12dd19a8fc50f7eeee0/cmd/registry/cmd/upload/bulk/openapi.go#L107) to match style expectations.
+- The API and version ids are derived from the `name` and `version` fields of the listing, possibly ["sanitized"](https://github.com/apigee/registry/blob/9bf1213bc7bf2ca5740bd12dd19a8fc50f7eeee0/cmd/registry/cmd/upload/openapi.go#L107) to match style expectations.
 
 The upload command is as follows:
 ```
-registry upload bulk discovery --project-id $PROJECTID
+registry upload discovery --project-id $PROJECTID
 ```
 This is a "bulk" uploader; it will upload every API spec that is listed by the Discovery Service.
 
