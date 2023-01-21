@@ -29,6 +29,6 @@ It is also possible to add information using direct calls to the methods of the 
 The `registry` tool also includes some high-level analysis capabilities.
 - [Checking APIs for Conformance to Style Guides](https://github.com/apigee/registry/wiki/Checking-APIs-for-Conformance-to-Style-Guides).
 
-# Generated `rpc` Commands
+# Direct RPC access
 
 The `registry` tool includes a collection of automatically-generated subcommands that provide direct access to all methods of the [Registry service](https://github.com/apigee/registry/blob/ef5b61a9c7b618c93557fb691930ee7bdd2da2e1/google/cloud/apigeeregistry/v1/registry_service.proto#L34). See [registry rpc](https://github.com/apigee/registry/wiki/registry-rpc) for details and applications.
