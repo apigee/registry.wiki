@@ -48,7 +48,7 @@ linters:
       uri: https://github.com/googleapis/api-linter
 ```
 
-# Computing API conformance
+# Checking APIs for Conformance to Style Guides
 
 With `registry compute conformance`, the registry tool checks conformance of an API spec with the appropriate API style guides. `registry compute conformance` uses a plugin interface that by convention, will use a plugin named `registry-lint-api-linter` to run the linter described above.
 
