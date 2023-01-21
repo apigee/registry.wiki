@@ -14,7 +14,7 @@ Configuration of the `registry` tool is modeled on the [`gcloud config`](https:/
 * Export registry contents with [registry export](https://github.com/apigee/registry/wiki/registry-export)
 * Upload and add information with [registry apply](https://github.com/apigee/registry/wiki/registry-apply)
 
-# `registry upload` subcommands provide opinionated uploads
+# Opinionated uploaders
 
 For demonstration purposes, several opinionated uploaders are built into the `registry` tool.
 These "bulk-upload" API descriptions from a variety of sources. For details of each, see the following subcommands of `registry upload`:
