@@ -3,26 +3,31 @@ The [registry](https://github.com/apigee/registry/tree/main/cmd/registry) tool i
 More details about the tool are available [here](https://github.com/apigee/registry/wiki/The-Registry-Tool).
 
 You can use the registry tool to create and manage the following :
-* API
+* APIs
 * API Versions
 * API Specs and their revisions
-* API Deployments
+* API Deployments and their revisions
 * Artifacts
 
-More detailed information on these is available in the [wiki](https://github.com/apigee/registry/wiki/The-Registry-Schema)
+More detailed information on these is available in
+[Schema for an API Registry](https://github.com/apigee/registry/wiki/Schema-for-an-API-Registry)
 
-## Pre-requisites
-1. [Setup](https://cloud.google.com/apigee/docs/api-hub/get-started-api-hub) your API hub instance
-2. [gcloud CLI](https://cloud.google.com/sdk/docs/install) installed
-3. Download the registry tool from https://github.com/apigee/registry/releases for your operating system.
+The `registry` tool can be used with standalone instances of the Registry server or with hosted instances
+like Google's [Apigee Registry API](https://cloud.google.com/apigee/docs/reference/apis/apigeeregistry/rest),
+which is included as part of [Apigee API hub](https://cloud.google.com/apigee/docs/api-hub/what-is-api-hub).
 
-   MacOS note: To run a downloaded registry tool on MacOS, you may need to unquarantine it by running the following on the command line:
-   ```
-   xattr -d com.apple.quarantine registry
-   ```
+## Prerequisites
+1. [Set up your API hub instance](https://cloud.google.com/apigee/docs/api-hub/get-started-api-hub) or your local instance of the Registry API server.
+2. If you are using a local instance, install [gcloud](https://cloud.google.com/sdk/docs/install).
+3. Download the `registry` tool from https://github.com/apigee/registry/releases for your operating system.
+
+MacOS note: To run a downloaded `registry` tool on MacOS, you may need to unquarantine it by running the following on the command line:
+```
+xattr -d com.apple.quarantine registry
+```
 
 ## Getting Started
-1. Create a configuration for your registry project
+1. Create a configuration for your registry project. For hosted instances:
     ```
     registry config configurations create config-<gcp-project-name> \
         --registry.address=apigeeregistry.googleapis.com:443 \
@@ -30,27 +35,27 @@ More detailed information on these is available in the [wiki](https://github.com
         --registry.project=<gcp-project-name> \
         --registry.location=global
     ```
-2. Command to  activate an existing configuration
+2. Your configuration will be automatically activated. You can switch between configurations with:
    ```
     registry config configurations activate <config-name>
    ```
 3. The registry tool needs to generate tokens to authenticate. 
-   Note: Please ensure the gcloud has been initialized using `gcloud auth login`
+   Note: Please ensure the `gcloud` has been initialized using `gcloud auth login`
    ```
    registry config set token-source 'gcloud auth print-access-token'
    ```
 4. The following commands will list the entries in your API registry
     ```
-    #List all apis
+    # List all apis
     registry get apis
 
-    #List versions of all apis
+    # List versions of all apis
     registry get apis/-/versions
 
-    #List all specs
+    # List all specs
     registry get apis/-/versions/-/specs
 
-    #List all deployments
+    # List all deployments
     registry get apis/-/deployments
 
     ```
@@ -77,12 +82,12 @@ More detailed information on these is available in the [wiki](https://github.com
 
 Often teams will want to manage / update  API information in the registry using CI/CD pipelines. 
 
-1. We allow export of API from the registry using :
+1. API information can be exported from the registry using [registry get](https://github.com/apigee/registry/wiki/registry-get).
     ```
     registry get apis/openapi-sample > openapi-sample.yaml
 
     ```
-2. This will generate a file with following details: 
+2. This will generate a file with contents like the following: 
     ```
     apiVersion: apigeeregistry/v1
     kind: API
@@ -140,16 +145,16 @@ Often teams will want to manage / update  API information in the registry using 
           metadata:
     ```
 3. API Teams can maintain these files in their source control repositories.
-4. Teams can make changes to this file 
+4. Teams can make changes to these files 
     a. e.g. add/update deployment information
-    b. Update metadata / labels/ annotations
-5. To apply these updates you can run the following command 
+    b. Update metadata including labels and annotations
+5. Updates can be applied to the registry with [registry apply](https://github.com/apigee/registry/wiki/registry-apply): 
     ```
     registry apply -f openapi-sample.yaml --parent=projects/PROJECT/locations/global
     ```
 
-6. To publish an updated specification file to the registry run the command in step 5. 
-    a. sourceURI can be a relative path the spec file,  e.g  file://specs/petstore-v1.yaml
+6. `registry apply` can also be used to update a spec to the registry. 
+    `sourceURI` can be a relative path to the spec file,  e.g  file://specs/petstore-v1.yaml
 
 
 ## Using Cloud Build to publish API information to registry
