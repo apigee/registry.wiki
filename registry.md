@@ -10,9 +10,15 @@ Configuration of the `registry` tool is modeled on the [`gcloud config`](https:/
 
 # Viewing and modifying a registry
 
+The `registry` tool includes a handful of commands that are designed to simplify construction and maintenance of an API registry.
+Each of these commands accepts a `PATTERN` argument that indicates the affected resources. Patterns can be rooted at the top level
+(e.g. `projects/myprojects/locations/global/apis`) or within a project (`apis`) if `registry.project` is set (see [registry config](https://github.com/apigee/registry/wiki/registry-config) for details). Patterns can include dashes in place of resource ids anywhere
+in the path. For example `apis/-/versions/-/specs/openapi` refers to all specs in the currently-configured project with resource id `openapi`.
+
 * Get contents of the registry with [registry get](https://github.com/apigee/registry/wiki/registry-get).
 * Export registry contents with [registry export](https://github.com/apigee/registry/wiki/registry-export).
 * Upload and add information with [registry apply](https://github.com/apigee/registry/wiki/registry-apply).
+* Delete resources from a registry with [registry delete](https://github.com/apigee/registry/wiki/registry-delete).
 
 # Opinionated uploaders
 
