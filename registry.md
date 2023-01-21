@@ -26,8 +26,8 @@ It is also possible to add information using direct calls to the methods of the 
 
 # Analyzing APIs
 
-The `registry` tool also includes some high-level analysis capabilities.
-- [Checking APIs for Conformance to Style Guides](https://github.com/apigee/registry/wiki/Checking-APIs-for-Conformance-to-Style-Guides).
+The `registry` tool also includes a few analysis capabilities.
+- Evaluate API conformance to style guides with [registry compute conformance](https://github.com/apigee/registry/wiki/registry-compute-conformance).
 
 # Direct RPC access
 
