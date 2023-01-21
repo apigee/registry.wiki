@@ -8,7 +8,7 @@ Configuration of the `registry` tool is modeled on the [`gcloud config`](https:/
 [Registry Tool Configuration](https://github.com/apigee/registry/wiki/Registry-Tool-Configuration) and
 [auth/README.md](/apigee/registry/blob/main/auth/README.md).
 
-# Important `registry` tool commands
+# Core `registry` tool commands
 
 * Get contents of the registry with [registry get](https://github.com/apigee/registry/wiki/registry-get)
 * Export registry contents with [registry export](https://github.com/apigee/registry/wiki/registry-export)
@@ -18,19 +18,15 @@ Configuration of the `registry` tool is modeled on the [`gcloud config`](https:/
 
 For demonstration purposes, several opinionated uploaders are built into the `registry` tool.
 These "bulk-upload" API descriptions from a variety of sources. For details of each, see the following subcommands of `registry upload`:
-- [Uploading OpenAPI Descriptions](/apigee/registry/wiki/Uploading-OpenAPI-Descriptions).
-- [Uploading Protocol Buffer Descriptions](/apigee/registry/wiki/Uploading-Protocol-Buffer-Descriptions).
-- [Uploading Google API Discovery Service Descriptions](https://github.com/apigee/registry/wiki/Uploading-Google-API-Discovery-Service-Descriptions).
+- Upload OpenAPI Descriptions with [registry upload openapi](/apigee/registry/wiki/registry-upload-openapi).
+- Upload Protocol Buffer Descriptions with [registry upload protos](/apigee/registry/wiki/registry-upload-protos).
+- Upload Google API Discovery Service Descriptions with [registry upload discovery](https://github.com/apigee/registry/wiki/registry-upload-discovery).
 
-For more general usage, the `registry apply` command provides structured uploads in a style that should be familiar to `kubectl` users. For details, see [Uploading Information with `registry apply`](https://github.com/apigee/registry/wiki/Uploading-Information-with-registry-apply).
-
-It is also possible to add information using direct calls to the methods of the Registry API. These can be made using subcommands of `registry rpc` as illustrated in [Uploading Information with the Registry API](https://github.com/apigee/registry/wiki/Uploading-Information-with-the-Registry-API).
-
+It is also possible to add information using direct calls to the methods of the Registry API. These can be made using subcommands of `registry rpc` (described below) as illustrated in [Uploading Information with the Registry API](https://github.com/apigee/registry/wiki/Uploading-Information-with-the-Registry-API).
 # Analyzing APIs
 
 The `registry` tool also includes some high-level analysis capabilities.
 - [Checking APIs for Conformance to Style Guides](https://github.com/apigee/registry/wiki/Checking-APIs-for-Conformance-to-Style-Guides).
-
 
 # `rpc` Commands (Generated)
 
