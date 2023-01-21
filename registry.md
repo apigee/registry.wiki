@@ -22,7 +22,7 @@ These "bulk-upload" API descriptions from a variety of sources. For details of e
 - Upload Protocol Buffer Descriptions with [registry upload protos](/apigee/registry/wiki/registry-upload-protos).
 - Upload Google API Discovery Service Descriptions with [registry upload discovery](https://github.com/apigee/registry/wiki/registry-upload-discovery).
 
-It is also possible to add information using direct calls to the methods of the Registry API. These can be made using subcommands of `registry rpc` (described below) as illustrated in [Uploading Information with the Registry API](https://github.com/apigee/registry/wiki/Uploading-Information-with-the-Registry-API).
+It is also possible to add information using direct calls to the methods of the Registry API. These can be made using subcommands of `registry rpc` (described below) as illustrated in [registry rpc](https://github.com/apigee/registry/wiki/registry-rpc).
 
 # Analyzing APIs
 
