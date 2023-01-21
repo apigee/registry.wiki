@@ -22,4 +22,4 @@ Welcome to the registry wiki! This is home for documentation of new features, wo
 
 Pages in this wiki are generally unstructured, but there are two types of information that we present in a regular form.
 * The [registry](/apigee/registry/wiki/registry) tool and its subcommands are described on pages with names matching the subcommands.
-* Schemas for registry contents are described on pages with names beginning with "Schema", e.g. [Schema for an API Registry](apigee/registry/wiki/Schema-for-an-API-Registry).
+* Schemas for registry contents are described on pages with names beginning with "Schema", e.g. [Schema for an API Registry](/apigee/registry/wiki/Schema-for-an-API-Registry).
