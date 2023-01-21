@@ -1,5 +1,3 @@
-# Representing API style guides
-
 API style guides can be stored in the registry in a structured format described in [Schema for API Style Guides](https://github.com/apigee/registry/wiki/Schema-for-API-Style-Guides).
 
 # Checking APIs for Conformance to Style Guides
