@@ -39,38 +39,38 @@ More detailed information on these is available in the [wiki](https://github.com
    ```
    registry config set token-source 'gcloud auth print-access-token'
    ```
-4. Following commands will list the entries in your API hub instance
+4. The following commands will list the entries in your API registry
     ```
     #List all apis
-    registry list apis
+    registry get apis
 
     #List versions of all apis
-    registry list apis/-/versions
+    registry get apis/-/versions
 
     #List all specs
-    registry list apis/-/versions/-/specs
+    registry get apis/-/versions/-/specs
 
     #List all deployments
-    registry list apis/-/deployments
+    registry get apis/-/deployments
 
     ```
-5. Following command will get you details of a specific entry 
+5. The following commands will return details of a specific entry 
 
     ```
-    #get details of a specific api entry
-    registry get apis/openapi-sample
+    # get details of a specific api entry
+    registry get apis/openapi-sample -o yaml
 
-    #get details of a specific version entry
-    registry get apis/openapi-sample/versions/v1
+    # get details of a specific version entry
+    registry get apis/openapi-sample/versions/v1 -o yaml
 
-    #get details of a specific version
-    registry get apis/openapi-sample/versions/v1/specs/petstore.json
+    # get details of a specific version
+    registry get apis/openapi-sample/versions/v1/specs/petstore.json -o yaml
 
-    #get the contents of a spec
-    registry get apis/openapi-sample/versions/v1/specs/petstore.json --contents
+    # get the contents of a spec
+    registry get apis/openapi-sample/versions/v1/specs/petstore.json -o contents
 
-    #get details of the deployment
-    registry get apis/openapi-sample/deployments/sample
+    # get details of a deployment
+    registry get apis/openapi-sample/deployments/sample -o yaml
     ```
 
 ## Managing API information in the registry
@@ -79,10 +79,10 @@ Often teams will want to manage / update  API information in the registry using 
 
 1. We allow export of API from the registry using :
     ```
-    registry export yaml apis/openapi-sample > openapi-sample.yaml
+    registry get apis/openapi-sample > openapi-sample.yaml
 
     ```
-2. This will generate the file with following details: 
+2. This will generate a file with following details: 
     ```
     apiVersion: apigeeregistry/v1
     kind: API
@@ -145,7 +145,7 @@ Often teams will want to manage / update  API information in the registry using 
     b. Update metadata / labels/ annotations
 5. To apply these updates you can run the following command 
     ```
-    registry apply -f openapi-sample.yaml --parent=projects/<gcp-project-name>/locations/global
+    registry apply -f openapi-sample.yaml --parent=projects/PROJECT/locations/global
     ```
 
 6. To publish an updated specification file to the registry run the command in step 5. 
