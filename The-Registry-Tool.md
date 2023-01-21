@@ -10,9 +10,9 @@ Configuration of the `registry` tool is modeled on the [`gcloud config`](https:/
 
 # Core `registry` tool commands
 
-* Get contents of the registry with [registry get](https://github.com/apigee/registry/wiki/registry-get)
-* Export registry contents with [registry export](https://github.com/apigee/registry/wiki/registry-export)
-* Upload and add information with [registry apply](https://github.com/apigee/registry/wiki/registry-apply)
+* Get contents of the registry with [registry get](https://github.com/apigee/registry/wiki/registry-get).
+* Export registry contents with [registry export](https://github.com/apigee/registry/wiki/registry-export).
+* Upload and add information with [registry apply](https://github.com/apigee/registry/wiki/registry-apply).
 
 # Opinionated uploaders
 
