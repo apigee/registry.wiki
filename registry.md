@@ -5,7 +5,7 @@ The [registry](https://github.com/apigee/registry/tree/main/cmd/registry) tool i
 # Configuration
 
 Configuration of the `registry` tool is modeled on the [`gcloud config`](https://cloud.google.com/sdk/gcloud/reference/config) command and its subcommands. This is implemented as `registry config` and described in 
-[Registry Tool Configuration](https://github.com/apigee/registry/wiki/Registry-Tool-Configuration) and
+[registry config](https://github.com/apigee/registry/wiki/registry-config) and
 [auth/README.md](/apigee/registry/blob/main/auth/README.md).
 
 # Viewing and modifying a registry
