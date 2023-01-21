@@ -1,5 +1,3 @@
-# Representing API style guides
-
 Google’s API style guide is described at https://aip.dev and can be applied to API designs using checks implemented in the open source [api-linter](https://linter.aip.dev/). The correspondence between the text of the AIPs and the linter rules is largely implicit. For analysis and reporting, it is helpful to have a machine-readable representation, which we describe in [style_guide.proto](https://github.com/apigee/registry/blob/main/google/cloud/apigeeregistry/v1/style/style_guide.proto) and represent externally in YAML.
 
 This style guide representation has a two-level structure that matches the AIPs. The top level is a list of guidelines, each corresponding to a numbered AIP, and each guideline has an associated list of one or more rules that represent it. Alternate style guides can be written for different API styles and to represent different design priorities.
