@@ -3,6 +3,8 @@
 it writes them into a directory structure that matches the registry hierarchy. This allows registries to be exported
 and inspected in more detailed ways that allow fine-grained modifications and updates to individual resources.
 
+For a description of the directory structure, see the page for [registry apply](https://github.com/apigee/registry/wiki/registry-apply#a-recommended-directory-structure-for-exported-registries).
+
 The following `registry export` invocation exports the entire contents of `projects/favs`:
 
 ```
