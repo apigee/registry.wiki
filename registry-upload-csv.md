@@ -14,6 +14,7 @@ datastore,v1,openapi.yaml,testdata/csv/datastore/v1/openapi.yaml
 ```
 
 - the uploader is currently hard-coded to specify a [mimetype](https://apigee.github.io/registry/media_types.html) of `application/x.openapi+gzip;version=3.0.0` for all API specs, and all specs are automatically gzipped before they are uploaded.
+This is noted in [#973](https://github.com/apigee/registry/issues/973).
 
 The upload command is as follows:
 ```
