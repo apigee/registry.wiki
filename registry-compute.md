@@ -1,0 +1,1 @@
+Registry compute command offers a variety of operations that can be run on the API information stored in the registry. Some examples include computing lint results (which we call the conformance report), computing scores, etc. More details in subsequent pages.
