@@ -15,10 +15,12 @@ Conformance is summarized with scores that are computed based on the conformance
 
 For more discussion, watch [Incenting Better APIs with API Scoreboards - Shruti Parab, Google](https://www.youtube.com/watch?v=6Vt9HW2A7n8) from the 2022 API Specifications Conference.
 
-## registry compute lint        
+## registry compute lint
+Soon to be deprecated, please check `compute conformance` command.        
 Compute lint results for API specs
 
-## registry compute lintstats   
+## registry compute lintstats
+Soon to be deprecated, please check `compute score` command.   
 Compute summaries of linter runs
 
 ## registry compute score       
