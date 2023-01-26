@@ -2,7 +2,7 @@ The `registry` tool includes an opinionated uploader that imports API descriptio
 
 The uploader makes these assumptions:
 
-- All API specs are stored on the local filesystem and in the same directory as the CSV file.
+- All API specs are stored on the local filesystem and paths are relative to the directory in which `registry upload csv` is run.
 
 - The CSV file has four columns. These can be in any order, but should follow the structure described by the first line, which should contain the values shown in the example below.
 ```
