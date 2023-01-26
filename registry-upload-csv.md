@@ -19,3 +19,4 @@ The upload command is as follows:
 ```
 registry upload csv $FILE
 ```
+An optional `--delimiter` flag can be used to change the field delimiter from `,` to another single character delimiter.
