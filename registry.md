@@ -23,10 +23,14 @@ in the path. For example `apis/-/versions/-/specs/openapi` refers to all specs i
 # Opinionated uploaders
 
 For demonstration purposes, several opinionated uploaders are built into the `registry` tool.
-These "bulk-upload" API descriptions from a variety of sources. For details of each, see the following subcommands of `registry upload`:
+They "bulk-upload" API descriptions from a variety of sources.
+We call them "opinionated" because they rely on assumptions about how the uploaded APIs should be organized
+in the registry and are just recommendations; users may prefer other assumptions and patterns.
+For details of each, see the following subcommands of `registry upload`:
 - Upload OpenAPI Descriptions with [registry upload openapi](/apigee/registry/wiki/registry-upload-openapi).
 - Upload Protocol Buffer Descriptions with [registry upload protos](/apigee/registry/wiki/registry-upload-protos).
 - Upload Google API Discovery Service Descriptions with [registry upload discovery](https://github.com/apigee/registry/wiki/registry-upload-discovery).
+- Upload lists of OpenAPI descriptions specified in CSV files with [registry upload csv](/apigee/registry/wiki/registry-upload-csv).
 
 It is also possible to add information using direct calls to the methods of the Registry API. These can be made using subcommands of `registry rpc` (described below) as illustrated in [registry rpc](https://github.com/apigee/registry/wiki/registry-rpc).
 
