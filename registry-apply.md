@@ -19,7 +19,7 @@ registry apply -f <directory of resources> -R --parent <parent>
 // If a project is provided, export the registry into our recommended structure.
 // By default, child resources will be written to individual files.
 // If the --nested option is provided, child resources will be nested into parents.
-registry export yaml <resource>
+registry export <resource>
 ```
 
 ## Registry Objects
