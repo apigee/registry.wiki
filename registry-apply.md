@@ -84,6 +84,7 @@ my-project/
           specs/
             discovery/
               info.yaml
+              discovery.json
               artifacts/
                 apihub-conformance.yaml
                 apihub-score.yaml
