@@ -30,8 +30,8 @@ Compute scores for the entities stored in the registry.
 registry get projects/$PROJECT/locations/global/artifacts/- --filter="mime_type.contains('ScoreDefinition')"
 ```
 Get the explanation of the definition by referring to the [ScoreDefinition proto](https://github.com/apigee/registry/blob/main/google/cloud/apigeeregistry/v1/scoring/definition.proto#L31).
-- An example usage of the command is `registry compute score projects/demo/locations/global/apis/petstore/versions/v1/specs/openapi.yaml`. The tool will pull all the suitable score definitions from the registry and compute a corresponding score which will be stored as an artifact under the supplied spec. A collection of resources can also be passed to this command and it will calculate the score for all the supplied resources.
 - Here is an example of how to define a [ScoreDefinition yaml](https://github.com/apigee/registry-experimental/blob/main/samples/apihub-experience/apihub-lint-errors.yaml). You can upload it to the registry using `registry apply -f apihub-lint-errors.yaml --parent=projects/$PROJECT/locations/global`.
+- An example usage of the command is `registry compute score projects/demo/locations/global/apis/petstore/versions/v1/specs/openapi.yaml`. The tool will pull all the suitable score definitions from the registry and compute a corresponding score which will be stored as an artifact under the supplied spec. A collection of resources can also be passed to this command and it will calculate the score for all the supplied resources.
 
 ### Attaching a Score artifact
 - The guided score path is a full end-to-end user journey where you get to define your own score definitions and how the score is calculated. But there is also a lightweight way to attach scores. You can directly attach a self computed score artifact to an entity (let's take spec as an example here). 
@@ -48,8 +48,8 @@ Compute score cards for APIs and API specs. A score card is a group of scores wh
 registry get projects/$PROJECT/locations/global/artifacts/- --filter="mime_type.contains('ScoreCardDefinition')"
 ```
 Get the explanation of the definition by referring to the [ScoreCardDefinition proto](https://github.com/apigee/registry/blob/main/google/cloud/apigeeregistry/v1/scoring/definition.proto#L243).
-- An example usage of the command is `registry compute scorecard projects/demo/locations/global/apis/petstore/versions/v1/specs/openapi.yaml`. The tool will pull all the suitable scoreCard definitions from the registry and compute a corresponding score card which will be stored as an artifact under the supplied spec. A collection of resources can also be passed to this command and it will calculate the score card for all the supplied resources.
 - Here is an example of how to define a [ScoreCardDefinition yaml](https://github.com/apigee/registry-experimental/blob/main/samples/apihub-experience/apihub-lint-summary.yaml). You can upload it to the registry using `registry apply -f apihub-lint-summary.yaml --parent=projects/$PROJECT/locations/global`.
+- An example usage of the command is `registry compute scorecard projects/demo/locations/global/apis/petstore/versions/v1/specs/openapi.yaml`. The tool will pull all the suitable scoreCard definitions from the registry and compute a corresponding score card which will be stored as an artifact under the supplied spec. A collection of resources can also be passed to this command and it will calculate the score card for all the supplied resources.
 
 ### Attaching a ScoreCard artifact
 - The guided score card path is a full end-to-end user journey where you get to define your own score card definitions and how the score card is calculated. But there is also a lightweight way to attach score cards. You can directly attach a self computed score card artifact to an entity (let's take spec as an example here). 
