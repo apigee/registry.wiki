@@ -1,5 +1,3 @@
-Registry resolve:
-
 This command invokes the controller framework.
 
 ## What is Registry Controller?
