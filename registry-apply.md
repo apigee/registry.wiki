@@ -22,7 +22,7 @@ registry apply -f <directory of resources> -R --parent <parent>
 registry export <resource>
 ```
 
-## Registry Objects
+## Registry YAML
 
 Following the patterns used in [Kubernetes Objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/), here we define a YAML format that describes resources along with metadata that identifies the type of information and its place in the registry.
 
@@ -66,7 +66,7 @@ These key-value pairs describe labels and annotations that are associated with r
 #### data
 The `data` section contains resource-specific fields. Kubernetes users might expect this section to be named `spec`. But in Kubernetes, `spec` describes desired state (as most Kubernetes inputs do). Here we are describing the actual state of the registry immediately after this resource is applied. This more closely corresponds to Kubernetes [ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/), which use `data `to name a similar section.
 
-### Example Objects
+### Example Registry YAML
 
 #### Top-level resource
 
