@@ -17,6 +17,8 @@ Resource names: `projects/{project}` (or `project/{project}/locations/global` as
 - **API proxies** add API runtime management features to an API by bridging connections from clients to target servers.
 - **API products** bundle and wrap API proxies with user management capabilities like developer key generation.
 
+Each of these can be considered to be a "kind" of API and listed in a registry. When we do that, we can also represent the relationships among them. 
+
 Resource names: `projects/{project}/locations/global/apis/{api}`
 
 # API Versions
