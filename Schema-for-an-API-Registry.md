@@ -23,7 +23,7 @@ Resource names: `projects/{project}/locations/global/apis/{api}`
 
 # API Versions
 
-A **version** represents a stable interface that an application developer would use to interact with an API. API versions are **abstract** (opposed to service implementations, aka deployments, which are **concrete**). Typically versions have names like ("v1", "v2") or ("1.0", "1.1"). Versions are especially of interest to API consumers, because consumers implement applications to use specific versions of APIs.
+A **version** represents a stable interface that an application developer would use to interact with an API. API versions are abstract (opposed to service implementations, aka deployments, which are concrete). Typically versions have names like ("v1", "v2") or ("1.0", "1.1"). Versions are especially of interest to API consumers, because consumers implement applications to use specific versions of APIs.
 
 Resource names: `projects/{project}/locations/global/apis/{api}/versions/{version}`
 
@@ -35,7 +35,7 @@ Resource names: `projects/{project}/locations/global/apis/{api}/versions/{versio
 
 # API Deployments
 
-A **deployment** represents a running instance of a service. Deployments are **concrete**. APIs can have multiple deployments that support different regions of availability, host different versions of the API, or provide different stability levels. Like specs, deployments are stored with revisions, allowing a history of changes to be tracked and referenced.
+A **deployment** represents a running instance of a service. Deployments are concrete. APIs can have multiple deployments that support different regions of availability, host different versions of the API, or provide different stability levels. Like specs, deployments are stored with revisions, allowing a history of changes to be tracked and referenced.
 
 Resource names: `projects/{project}/locations/global/apis/{api}/deployments/{deployment}`
 
