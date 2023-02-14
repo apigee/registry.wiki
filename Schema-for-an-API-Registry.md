@@ -9,7 +9,7 @@ Resource names: `projects/{project}` (or `project/{project}/locations/global` as
 
 # APIs
 
-**APIs** are top-level entries in an API registry. But what is an API? While we started with a relatively narrow definition of APIs (see "Reference API" below), we've come to include many different kinds of APIs in our registries. Here is an open-ended list:
+**APIs** are top-level entries in an API registry. But what is an API? We started with a relatively narrow definition of APIs (see "Reference API" below),but have come to include many different kinds of APIs in our registries. Here is an open-ended list:
 
 - **API reference designs** are high-level abstractions that correspond to a relationship between an API producer and its consumers to provide a set of capabilities that can be used in consumer applications. Because these can be long-term relationships, APIs often have multiple versions in various lifecycle stages. In a registry, an API reference design typically describes other kinds of APIs in the registry.
 - **API servers** are instances that serve an API on a network, usually public-available. As standalone entities, we don't know much about their implementation and operations, but sometimes, all we know about an API is its address, and we register it to note its existence..
