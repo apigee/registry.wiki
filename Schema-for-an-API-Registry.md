@@ -12,8 +12,8 @@ Resource names: `projects/{project}` (or `project/{project}/locations/global` as
 **APIs** are top-level entries in an API registry. But what is an API? We started with a relatively narrow definition of APIs (see "Reference API" below), but have come to include many different kinds of APIs in our registries. Here is an open-ended list:
 
 - **API reference designs** are high-level abstractions that correspond to a relationship between an API producer and its consumers to provide a set of capabilities that can be used in consumer applications. Because these can be long-term relationships, APIs often have multiple versions in various lifecycle stages. In a registry, an API reference design typically describes other kinds of APIs in the registry.
-- **API hosts** are instances that serve an API on a network, usually public-available. As standalone entities, we don't know much about their implementation and operations, but sometimes, all we know about an API is its address, and we register it to note its existence.
-In many organizations, API hosts are legacy servers and are candidates for improved API management.
+- **API hosts** are instances that serve an API on a network, usually public-available. We might not know much about their implementation and operations; sometimes, all we know about an API is its address, but we register it to note its existence and increase awareness
+of its status. In many organizations, API hosts are legacy servers and are candidates for improved API management.
 - **API targets** are API servers that are on a secured network that are exposed by a proxy. These typically implement business logic of APIs but leave API management features to proxies.
 - **API proxies** add API runtime management features to an API by bridging connections from clients to target servers.
 - **API products** bundle and wrap API proxies with user management capabilities like developer key generation.
