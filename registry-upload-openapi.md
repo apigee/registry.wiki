@@ -8,7 +8,7 @@ The uploader makes these assumptions:
 
 - The version name is assumed to be the name of a version of an API. Due to a nuance of the OpenAPI Specification, this may not be true for these examples. In the OpenAPI Directory, version directory names are determined by the values in the version fields of the OpenAPI docuuments. But according to the OpenAPI Specification, version names in OpenAPI documents describe the version of the document and not the of API. We find there is considerable confusion over this, and since this is a sample/experimental import, we make the assumption that the directory name is the name of the API version. Note that the importer only considers the directory name and doesn't look at the value of the version field in the OpenAPI document.
 
-- OpenAPI documents are in files named either `swagger.yaml` or `openapi.yaml`. **WARNING** if your spec is stored with a different filename, we'll miss it. Please let us know if you think we should support other names or file extensions (`.yml`? `.json`?).
+- OpenAPI documents are in files named either `swagger.yaml` or `openapi.yaml`. **WARNING:** if your spec is stored with a different filename, we'll miss it. Please let us know if you think we should support other names or file extensions (`.yml`? `.json`?).
 
 - OpenAPI documents are stored in a single file and are complete, i.e. "fully-resolved", with no references to external files.
 
