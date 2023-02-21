@@ -1,6 +1,7 @@
 Following the patterns used in [Kubernetes Objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/), here we define a YAML format that describes resources along with metadata that identifies the type of information and its place in the registry.
 
-The general structure is illustrated below.
+The general structure is illustrated below and implemented in [pkg/models](https://github.com/apigee/registry/tree/main/pkg/models).
+
 ```
 apiVersion: apigeeregistry/v1
 kind: <kind>
@@ -120,7 +121,7 @@ items:
 ```
 ## Importing API specs with Registry YAML
 
-For many reasons, we think it is important to maintain API specs in separate files and not include them inline in Registry YAML files. To import them with Registry YAML, `registry apply` uses the `filename` field of specs to identify the files to upload and it looks for these files in the same directory where the referring YAML file is found. If no file is found, `registry apply` attempts to read the spec from the URI in the `sourceURI` field.
+[For a number of reasons](https://github.com/apigee/registry/issues/989), we think it is important to maintain API specs in separate files and not include them inline in Registry YAML files. To import them with Registry YAML, `registry apply` uses the `filename` field of specs to identify the files to upload and it looks for these files in the same directory where the referring YAML file is found. If no file is found, `registry apply` attempts to read the spec from the URI in the `sourceURI` field.
 
 ## A Recommended Directory Structure for Exported Registries
 
