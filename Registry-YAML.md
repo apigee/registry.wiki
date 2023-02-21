@@ -118,6 +118,9 @@ items:
       displayName: My Artifact
       description: Description of my artifact.
 ```
+## Importing API specs with Registry YAML
+
+For many reasons, we think it is important to maintain API specs in separate files and not include them inline in Registry YAML files. To import them with Registry YAML, `registry apply` uses the `filename` field of specs to identify the files to upload and it looks for these files in the same directory where the referring YAML file is found. If no file is found, `registry apply` attempts to read the spec from the URI in the `sourceURI` field.
 
 ## A Recommended Directory Structure for Exported Registries
 
