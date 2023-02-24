@@ -1,6 +1,6 @@
 Following the patterns used in [Kubernetes Objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/kubernetes-objects/), here we define a YAML format that describes resources along with metadata that identifies the type of information and its place in the registry.
 
-The general structure is illustrated below and implemented in [pkg/models](https://github.com/apigee/registry/tree/main/pkg/models).
+The general structure is illustrated below and implemented in [pkg/encoding](https://github.com/apigee/registry/tree/main/pkg/encoding).
 
 ```
 apiVersion: apigeeregistry/v1
