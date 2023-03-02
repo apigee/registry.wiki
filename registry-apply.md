@@ -1,4 +1,4 @@
-The `registry apply` subcommand allows information to be uploaded to the registry from [Registry YAML](https://github.com/apigee/registry/wiki/Registry-YAML). It follows the style of [kubectl apply](https://jamesdefabia.github.io/docs/user-guide/kubectl/kubectl_apply), and new feature requests that correspond to existing `kubectl apply` features will be prioritized.
+`registry apply` uploads information to the registry from [Registry YAML](https://github.com/apigee/registry/wiki/Registry-YAML). It follows the style of [kubectl apply](https://jamesdefabia.github.io/docs/user-guide/kubectl/kubectl_apply), and new feature requests that correspond to existing `kubectl apply` features will be prioritized.
 
 ## Examples
 ```
