@@ -44,3 +44,7 @@ registry rpc get-api-spec-contents \
   --name projects/$PROJECT/locations/global/apis/petstore/versions/1.0.0/specs/openapi \
   --json | jq .data -r | base64 -d
 ```
+
+# Notes
+
+- The `registry rpc` subcommands currently do not recognize the `registry.project` setting. Resource names must be fully-specified and include the `projects/PROJECT/locations/global` prefix.
