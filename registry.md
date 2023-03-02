@@ -20,7 +20,7 @@ in the path. For example `apis/-/versions/-/specs/openapi` refers to all specs i
 * Upload and add information with [registry apply](https://github.com/apigee/registry/wiki/registry-apply).
 * Delete resources from a registry with [registry delete](https://github.com/apigee/registry/wiki/registry-delete).
 
-# Opinionated uploaders
+# Uploaders
 
 For demonstration purposes, several opinionated uploaders are built into the `registry` tool.
 They "bulk-upload" API descriptions from a variety of sources.
