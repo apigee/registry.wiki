@@ -33,7 +33,4 @@ data:
     - id: email
       displayName: Support Email
       description: Contact the API support team
-    - id: postman
-      displayName: Postman
-      description: Try this API with Postman!
 ```
