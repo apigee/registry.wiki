@@ -1,7 +1,7 @@
 
 Here is a [GitHub Actions](https://github.com/features/actions) workflow that runs the `registry` tool to apply an API description to a hosted instance of the [Registry API](https://github.com/apigee/registry).
 
-To use it, place it in the `.github/workflows` directory of your repository and replace `apis/testapi` with the repo-local path to the YAML that you would like to apply.
+To use it, store the file below in the `.github/workflows` directory of your repository and replace `apis/testapi` with the repo-local path to the YAML that you would like to apply. You can name the file anything with the `.yaml` suffix, e.g. `apply.yaml`.
 
 This workflow requires a [Google Cloud Service Account](https://cloud.google.com/iam/docs/service-account-overview) that is associated with the project containing your [hosted API hub](https://cloud.google.com/apigee/docs/api-hub/what-is-api-hub) instance (the `$GOOGLE_CLOUD_PROJECT` environment variable is set automatically). After creating the service account, create and download a JSON key and paste the contents of the downloaded key file into a [GitHub repository secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets). This action assumes that the secret is named `REPOSITORY_ACTIONS`.
 
