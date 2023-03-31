@@ -1,5 +1,5 @@
 
-Here is a GitHub actions workflow that runs the `registry` tool to apply an API description to a hosted instance of the Registry API.
+Here is a GitHub Actions workflow that runs the `registry` tool to apply an API description to a hosted instance of the Registry API.
 
 To use it, place it in the `.github/workflows` directory of your repository and replace `apis/testapi` with the repo-local path to the YAML that you would like to apply.
 
