@@ -30,17 +30,19 @@ jobs:
       uses: 'google-github-actions/setup-gcloud@v1'
     - name: Verify the Google Cloud SDK installation
       run: 'gcloud info'
-    - name: Get the registry tool.
-      run: "curl -L https://raw.githubusercontent.com/apigee/registry/main/downloadLatest.sh | sh -"
-    - name: Configure the registry tool.
+    - name: Get the registry tool
       run: |
-        ~/.registry/bin/registry config configurations create hosted
-        ~/.registry/bin/registry config set address apigeeregistry.googleapis.com:443
-        ~/.registry/bin/registry config set token-source 'gcloud auth print-access-token'
-        ~/.registry/bin/registry config set location global
-        ~/.registry/bin/registry config set project $GOOGLE_CLOUD_PROJECT
-    - name: Run a query to verify the registry authentication.
-      run: "~/.registry/bin/registry get artifacts"
+        curl -L https://raw.githubusercontent.com/apigee/registry/main/downloadLatest.sh | sh -
+        echo "$HOME/.registry/bin" >> $GITHUB_PATH
+    - name: Configure the registry tool
+      run: |
+        registry config configurations create hosted
+        registry config set address apigeeregistry.googleapis.com:443
+        registry config set token-source 'gcloud auth print-access-token'
+        registry config set location global
+        registry config set project $GOOGLE_CLOUD_PROJECT
+    - name: Run a query
+      run: "registry get artifacts"
     - name: Apply an API description from the `apis/testapi` directory of this repository.
-      run: "~/.registry/bin/registry apply -f apis/testapi -R"
+      run: "registry apply -f apis/testapi -R"
 ```
