@@ -8,7 +8,7 @@ Here is a sample `FieldSet`, described with [Registry YAML](https://github.com/a
 apiVersion: apigeeregistry/v1
 kind: FieldSet
 metadata:
-  parent: apis/acme.com
+  parent: apis/APIID
   name: support
 data:
   definitionName: projects/PROJECTID/locations/global/artifacts/support
