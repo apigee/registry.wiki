@@ -17,7 +17,7 @@ data:
     portal: "Support"
 ```
 
-The `definitionName` in the above `FieldSet` refers to a `FieldSetDefinition` that describes the contents of the `FieldSet` and how it should be displayed. It can be added as a project-level artifact with `registry apply -f support.yaml:
+The `definitionName` in the above `FieldSet` refers to a `FieldSetDefinition` that describes the contents of the `FieldSet` and how it should be displayed. It can be added as a project-level artifact with `registry apply -f supportdefinition.yaml:
 ```
 apiVersion: apigeeregistry/v1
 kind: FieldSetDefinition
