@@ -14,7 +14,7 @@ data:
   definitionName: projects/PROJECTID/locations/global/artifacts/support
   values:
     email: "apiteam@acme.com"
-    portal: "[Acme Developer Support](https://developer.acme.com/support)"
+    portal: "Support"
 ```
 
 The `definitionName` in the above `FieldSet` refers to a `FieldSetDefinition` that describes the contents of the `FieldSet` and how it should be displayed. It can be added as a project-level artifact with `registry apply -f support.yaml:
