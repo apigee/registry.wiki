@@ -41,12 +41,6 @@ Here's a small `bash` script that shows how these can be set with the `registry`
 # This script illustrates a way to use the registry tool
 # to set a custom field set on an API.
 
-# Please be sure that the registry tool is configured to point to your project.
-# The following configuration is for Google-hosted registries.
-registry config set address apigeeregistry.googleapis.com:443
-registry config set insecure false
-registry config set location global
-
 # Your registry project ID.
 # If PROJECT_ID is unspecified, use a default value.
 PROJECT_ID=${PROJECT_ID:-catalog}
@@ -54,6 +48,12 @@ PROJECT_ID=${PROJECT_ID:-catalog}
 # The ID of the API we want to annotate.
 # If API_ID is unspecified, use a default value.
 API_ID=${API_ID:-adafruit.com}
+
+# Please be sure that the registry tool is configured to point to your project.
+# The following configuration is for Google-hosted registries.
+registry config set address apigeeregistry.googleapis.com:443
+registry config set insecure false
+registry config set location global
 
 # Configure the registry tool to use your project.
 registry config set project ${PROJECT_ID}
