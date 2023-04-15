@@ -94,8 +94,14 @@ data:
     team: "API Makers"
 EOF
 ```
+Save this to a file named `fieldset.sh` and apply it with the following:
+
+```
 # This sets the API_ID and PROJECT_ID from the command-line before running the script.
-API_ID=adafruit.com PROJECT_ID=registry-eval ./fieldset.sh 
+# Alternately, you could just edit them in the `fieldset.sh` script.
+API_ID=adafruit.com PROJECT_ID=registry-eval bash ./fieldset.sh 
 ```
 
+Now your field set is ready for display. In API Hub, it will be on the right side of
+the screen like this:
 ![image](https://user-images.githubusercontent.com/405/232172362-6de0d332-39de-4947-8264-22bc6802ee79.png)
