@@ -14,7 +14,7 @@ data:
   definitionName: projects/PROJECTID/locations/global/artifacts/support
   values:
     email: "apiteam@acme.com"
-    portal: "Support"
+    team: "Team"
 ```
 
 The `definitionName` in the above `FieldSet` refers to a `FieldSetDefinition` that describes the contents of the `FieldSet` and how it should be displayed. It can be added as a project-level artifact with `registry apply -f supportdefinition.yaml:
@@ -27,10 +27,75 @@ data:
   displayName: Support
   description: Look here to find support for this API.
   fields:
-    - id: portal
-      displayName: Developer Portal
-      description: API documentation and access to developer tokens
+    - id: team
+      displayName: Team
+      description: Team that owns the API
     - id: email
       displayName: Support Email
-      description: Contact the API support team
+      description: Contact the API support team for this APIsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
 ```
+
+Here's a small `bash` script that shows how these can be set with the `registry` tool:
+```
+#!/bin/bash
+# This script illustrates a way to use the registry tool
+# to set a custom field set on an API.
+
+# Please be sure that the registry tool is configured to point to your project.
+# The following configuration is for Google-hosted registries.
+registry config set address apigeeregistry.googleapis.com:443
+registry config set insecure false
+registry config set location global
+
+# Your registry project ID.
+# If PROJECT_ID is unspecified, use a default value.
+PROJECT_ID=${PROJECT_ID:-catalog}
+
+# The ID of the API we want to annotate.
+# If API_ID is unspecified, use a default value.
+API_ID=${API_ID:-adafruit.com}
+
+# Configure the registry tool to use your project.
+registry config set project ${PROJECT_ID}
+
+# Apply the FieldSetDefinition. This only needs to be
+# done once for all APIs that use this definition.
+registry apply -f - <<EOF
+apiVersion: apigeeregistry/v1
+kind: FieldSetDefinition
+metadata:
+  name: support
+data:
+  displayName: Support Information
+  description: Look here to find support for this API.
+  fields:
+    - id: team
+      displayName: Team
+      description: Team that owns the API
+    - id: email
+      displayName: Support Email
+      description: Contact the API support team for this API
+EOF
+
+# Apply the FieldSet. This contains the specific values associated
+# with its parent. The parent field is a resource name relative
+# to the configured project. "apis/API_ID" is equivalent to
+# "projects/PROJECT_ID/locations/global/apis/API_ID".
+registry apply -f - <<EOF
+apiVersion: apigeeregistry/v1
+kind: FieldSet
+metadata:
+  parent: apis/${API_ID}
+  name: support
+data:
+  definitionName: projects/${PROJECT_ID}/locations/global/artifacts/support
+  values:
+    email: "apiteam@acme.com"
+    team: "API Makers"
+EOF
+```
+# This sets the API_ID and PROJECT_ID from the command-line before running the script.
+API_ID=adafruit.com PROJECT_ID=registry-eval ./fieldset.sh 
+```
+
+![image](https://user-images.githubusercontent.com/405/232172362-6de0d332-39de-4947-8264-22bc6802ee79.png)
