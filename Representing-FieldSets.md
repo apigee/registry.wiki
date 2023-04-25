@@ -32,8 +32,10 @@ data:
       description: Team that owns the API
     - id: email
       displayName: Support Email
-      description: Contact the API support team for this APIsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+      description: Contact the API support team for this API
 ```
+
+# Example script 
 
 Here's a small `bash` script that shows how these can be set with the `registry` tool:
 ```
