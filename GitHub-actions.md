@@ -1,4 +1,4 @@
-We've create a couple of unpublished Github actions to help with Github workflow integrations:
+We've create a couple of unpublished GitHub actions to help with GitHub workflow integrations:
 
 * setup-registry - ensures registry CLI is installed and configured
 * registry-check - runs `registry check` and emits an appropriate report to the workflow and exit code
