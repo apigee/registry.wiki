@@ -6,7 +6,7 @@ We've create a couple of unpublished GitHub actions to help with GitHub workflow
 
 ### Example workflow using a local registry service
 
-```
+``` yaml
     services:
       local-registry:
         image: ghcr.io/apigee/registry-server:main
@@ -35,7 +35,8 @@ We've create a couple of unpublished GitHub actions to help with GitHub workflow
 ```
 
 ### Example workflow using a GCP hosted registry
-```
+
+```yaml
   steps:
     - name: Set up Google Cloud auth
       uses: google-github-actions/auth@v1
