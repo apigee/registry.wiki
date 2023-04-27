@@ -1,4 +1,11 @@
-Registry compute command offers a variety of operations that can be run on the API information stored in the registry. Some examples include computing lint results (which we call the conformance report), computing scores, etc. More details in in subsequent headings.
+Registry compute command offers a variety of operations that can be run on the API information stored in the registry. Some examples include computing lint results (which we call the conformance report), computing scores, etc. 
+
+Important note: `registry compute conformance` requires local installation of any linters used in the style guide:
+* [Google API Linter](https://linter.aip.dev/)
+* [Spectral](https://github.com/stoplightio/spectral#-installation)
+* [gnostic](https://github.com/google/gnostic#installation-and-getting-started)
+
+More details in in subsequent headings.
 
 ##  registry compute complexity  
 Compute complexity metrics of API specs
