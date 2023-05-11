@@ -51,7 +51,7 @@ Here's an example of a full-featured workflow that pulls everything together. It
 1. Set up the CLI to access a cloud Registry
 1. Apply the yaml to the cloud Registry
 
-Note: The following is also an example of using GCP Workload Identity Federation with Github OIDC, see 
+Note: The following example uses GCP Workload Identity Federation with Github OIDC, see 
 [Configuring OpenID Connect in Google Cloud Platform](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-google-cloud-platform) 
 for details.
 
