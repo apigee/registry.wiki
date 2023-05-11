@@ -52,8 +52,9 @@ Here's an example of a full-featured workflow that pulls everything together. It
 1. Apply the yaml to the cloud Registry
 
 Note: The following example uses GCP Workload Identity Federation with Github OIDC, see 
-[Configuring OpenID Connect in Google Cloud Platform](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-google-cloud-platform) 
-for details.
+[Enabling keyless authentication from GitHub Actions](https://cloud.google.com/blog/products/identity-security/enabling-keyless-authentication-from-github-actions) 
+for an overview of this setup and the Github reference for detailed security attributes:
+[Configuring OpenID Connect in Google Cloud Platform](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-google-cloud-platform).
 
 ```yaml
 on: [push, pull_request]
