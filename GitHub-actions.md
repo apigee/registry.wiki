@@ -4,8 +4,8 @@ The following Github actions are unpublished, but available directly from the re
 
 ## setup-registry
 
-[setup-registry](https://github.com/apigee/registry/blob/main/.github/actions/setup-registry/action.yml)
-ensures registry CLI is locally installed and configured for further workflow actions. For example, a
+The [setup-registry](https://github.com/apigee/registry/blob/main/.github/actions/setup-registry/action.yml)
+action ensures registry CLI is locally installed and configured for further workflow actions. For example, a
 setup to access a Registry hosted on Google Cloud might look like this:
 
 ```yaml
@@ -51,7 +51,9 @@ Here's an example of a full-featured workflow that pulls everything together. It
 1. Set up the CLI to access a cloud Registry
 1. Apply the yaml to the cloud Registry
 
-
+Note: The following is also an example of using GCP Workload Identity Federation with Github OIDC, see 
+[Configuring OpenID Connect in Google Cloud Platform](https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-google-cloud-platform) 
+for details.
 
 ```yaml
 on: [push, pull_request]
