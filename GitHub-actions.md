@@ -66,8 +66,8 @@ jobs:
 
     env:
       registry-yaml: entity.yaml
-      workload_identity_provider: "projects/123/locations/global/workloadIdentityPools/github/providers/github"
-      service_account: "account@123.iam.gserviceaccount.com"
+      workload_identity_provider: "projects/test/locations/global/workloadIdentityPools/github/providers/github"
+      service_account: "serviceaccount@test.iam.gserviceaccount.com"
 
     permissions:
       id-token: write # required for requesting the JWT
