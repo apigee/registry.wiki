@@ -47,19 +47,19 @@ It appears that the Go client library is trying to interpret the HTTP response a
 
 Filter expressions are written in the CEL language, which is documented [here](https://github.com/google/cel-spec/blob/master/doc/langdef.md).
 
-Using the registry tool, a filtered request could be made like this:
+Using the `registry` tool, a filtered request could be made like this:
 ```
 registry get apis -o yaml --filter "'apihub-team' in labels && labels['apihub-team'] == 'demo'"
 ```
 
-The first part ("'apihub-team' in labels &&") could be omitted if every API has an `apihub-team` label defined, but it's a good precaution because the CEL evaluation will throw an error if any API doesn't have a value for `apihub-team`. That error looks like this:
+The first part (`'apihub-team' in labels &&`) could be omitted if every API has an `apihub-team` label defined, but it's a good precaution because the CEL evaluation will throw an error if any API doesn't have a value for `apihub-team`. That error looks like this:
 ```
 Error: rpc error: code = InvalidArgument desc = no such key: apihub-team
-``
+```
 
-So "`apihub-team` in labels" is just verifying that the 'apihub-team' label is defined before we try to read it with "labels['apihub-team']".
+So `'apihub-team' in labels` is just verifying that the `apihub-team` label is defined before we try to read it with `labels['apihub-team']`.
 
-You could make this same request in an HTTP request as follows (after setting PROJECT to your project ID):
+You could make this same request in an HTTP request as follows (after setting `PROJECT` to your project ID):
 ```
 curl "https://apigeeregistry.googleapis.com/v1/projects/${PROJECT}/locations/global/apis?filter=%27apihub-team%27%20in%20labels%20%26%26%20labels%5B%27apihub-team%27%5D%20%3D%3D%20%demo%27" \
   -H "Authorization: Bearer `gcloud auth print-access-token`"
